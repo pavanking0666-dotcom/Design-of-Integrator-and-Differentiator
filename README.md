@@ -1,3 +1,5 @@
+# NAME : PAVAN KUMAR GM
+# REG NO : 212225060194
 # Design-of-Integrator-and-Differentiator
 ### AIM:
 To design and test the performance of integrator and differentiator circuits using Op-amp.
@@ -48,12 +50,14 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/9b266103-e1da-4f93-b7a5-916e523fd14b" />
 
+<img width="1600" height="1449" alt="image" src="https://github.com/user-attachments/assets/338f9f5a-1349-425c-8595-1340f8266b33" />
+
 ### TABULATION:
 
 | Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+|-------------|---------------------|------------------------|----------------------|----------------------|-------------------------|-----------------------|
+| Sine Wave   |     3V              |       1ms              |      1kHz            |         3.2V         |    1ms                  |     1kHz              |    
+| Square Wave |     3V              |       1ms              |      1kHz            |          3.2V        |    1ms                  |     1kHz              |
 
 
 ### MODEL GRAPH
@@ -62,19 +66,39 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="940" height="558" alt="image" src="https://github.com/user-attachments/assets/c061b815-c3f3-4d69-874d-a539c1bdf779" />
 
+## practical graph
+
+<img width="1036" height="1600" alt="image" src="https://github.com/user-attachments/assets/97bec993-4a44-47c5-adae-a1b25d57507e" />
+
+**SIMULATED OUTPUT**
+<img width="1917" height="866" alt="Screenshot 2026-10-29 124619" src="https://github.com/user-attachments/assets/15e3cea2-5f3b-4784-bedc-c9f41f54ef45" />
+<img width="1900" height="861" alt="Screenshot 2026-10-29 125651" src="https://github.com/user-attachments/assets/689f94d8-68cd-468e-9bc6-53fb1993b78b" />
+
+
 ### DIFFERENTIATOR CIRCUIT DIAGRAM
 
 <img width="673" height="356" alt="image" src="https://github.com/user-attachments/assets/677abdb4-c856-4d60-a6cf-d48b23a6e4a3" />
 
+<img width="1600" height="1328" alt="image" src="https://github.com/user-attachments/assets/3d8299fb-5c35-4528-a17c-d56e2a7366fb" />
+
 ### TABULATION:
 
 | Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+|-------------|---------------------|------------------------|----------------------|----------------------|-------------------------|-----------------------|
+| Sine Wave   |   3V                |      1ms               |      1kHz            |         15.6V        |        1ms              |     1kHz                    
+| Square Wave |    3V               |      1ms               |       1kHz           |          23.6V       |        1ms              |     1kHz              |
+
 
 ### MODEL GRAPH
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
+
+## practical graph
+
+<img width="1108" height="1600" alt="image" src="https://github.com/user-attachments/assets/d7c928dd-c0e4-4a6f-ad90-3fa31ae95f33" />
+
+**SIMULATED OUTPUT**
+<img width="1600" height="763" alt="image" src="https://github.com/user-attachments/assets/30ed7a72-5ce9-48d7-89c3-bfc981588e6e" />
+<img width="1600" height="765" alt="image" src="https://github.com/user-attachments/assets/6cbdbe7b-18ee-4d55-a573-31d01fd219e7" />
 
 ### PROCEDURE
 1.	Connections are given as per the circuit diagram
